@@ -1,6 +1,8 @@
-Get the absences of a group via `GET` request
+Get the absence list of a group via `GET` request
 ***
 Basepath: `https://<your_wilma_server/api/v1/groups/<group_id>/absences`
+
+(Replace the `<group_id>` with the group ID. You can get groups via `https://<your_wilma_server/groups/index_json`)
 
 Method: `GET`
 
